@@ -25,9 +25,15 @@ range at which a radar can detect a target.
 
 9. Verify the Result: Analyse the output and study the effect of different radar parameters on the maximum detection range
 # TABULATION 
+<img width="1200" height="1600" alt="WhatsApp Image 2026-12-30 at 1 47 43 PM" src="https://github.com/user-attachments/assets/6e1c901c-ecaa-4486-9f5d-e62dea1da956" />
+
 
 # MODEL GRAPH 
+<img width="1200" height="1600" alt="WhatsApp Image 2026-12-30 at 1 48 31 PM" src="https://github.com/user-attachments/assets/a4e41207-9bd9-4a08-8872-28d8f6947a12" />
+
 
 # CALCULATION 
+<img width="1200" height="1600" alt="WhatsApp Image 2026-12-30 at 1 48 50 PM" src="https://github.com/user-attachments/assets/f0beb385-5a04-445d-bcfe-a2747ae5fd7c" />
 
 # RESULT
+The RADAR was simulated in Scilab and the graph of Rmax vs Pt,Rmax vs bt and Rmax were determined
